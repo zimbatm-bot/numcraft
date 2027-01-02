@@ -150,7 +150,7 @@ def main() -> int:
             print(f"{name}: {mod['filename']} -> {file['filename']}")
             for project in missing_dependencies(new, known):
                 slug = get(f"{MODRINTH}/project/{project}")["slug"]
-                print(f"{name}: requires {slug} ({project}), which is not in {args.file}")
+                print(f"{name}: requires {slug} ({project}), which is not in {path}")
             updates += 1
             if args.write:
                 table = f"mods.{name}"
