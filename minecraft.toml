@@ -202,11 +202,10 @@ server = true
 client = true
 
 [mods.distant-horizons]
-hold = "3.3.3 stops the server start: NoClassDefFoundError in spark"
 modrinth_id = "uCdwusMi"
-version_id = "B1HnfKO7"
-filename = "DistantHorizons-3.0.3-b-1.21.11-fabric-neoforge.jar"
-hash = "sha512-CyOsAkwjz/3GkS6FLFeYV9nBwgCkt2kGTymIL97Pg0QqQ90bnNZXL1NY+iCMFhoII9z249MuU15X7upCw4/Cpw=="
+version_id = "ZanNAXDM"
+filename = "DistantHorizons-3.5.0-1.21.11-fabric-neoforge.jar"
+hash = "sha512-FLQ1CBP3Gv33nd97EvzozroPM3yZBYFcww2BQAhS2mQZo3qlMgfZKAK2q4gYpgQ2h8K45B096ZHbDzbKZ7lXaw=="
 server = true
 
 [mods.servercore]
